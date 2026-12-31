@@ -1,0 +1,6 @@
+{
+  "name": "SmartOrder",
+  "description": "AI-powered wholesale marketplace, Blinkit-style homemade products store, inventory intelligence, and business automation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
